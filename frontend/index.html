@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Utility Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-block">
+        <div class="brand-mark">AI</div>
+        <div>
+          <p class="brand-name">AI Utility Dashboard</p>
+          <p class="brand-tag">Smart tools in one workspace</p>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-link active" data-view="welcome">
+          <span class="nav-icon">🏠</span>
+          Dashboard
+        </button>
+        <button class="nav-link" data-view="weather">
+          <span class="nav-icon">🌦</span>
+          Weather
+        </button>
+        <button class="nav-link" data-view="news">
+          <span class="nav-icon">📰</span>
+          News
+        </button>
+        <button class="nav-link" data-view="jokes">
+          <span class="nav-icon">😂</span>
+          Jokes
+        </button>
+        <button class="nav-link" data-view="recipes">
+          <span class="nav-icon">🍳</span>
+          Recipes
+        </button>
+        <button class="nav-link" data-view="vehicle">
+          <span class="nav-icon">🚗</span>
+          Vehicle
+        </button>
+        <button class="nav-link" data-view="stocks">
+          <span class="nav-icon">📈</span>
+          Stocks
+        </button>
+        <button class="nav-link" data-view="nasa">
+          <span class="nav-icon">🚀</span>
+          NASA
+        </button>
+      </nav>
+
+      <div class="theme-card">
+        <div>
+          <p class="label">Theme</p>
+          <p class="small">Smooth mode for your workspace</p>
+        </div>
+        <button id="themeToggle" class="theme-button">Light</button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div>
+          <p class="section-label">Welcome back</p>
+          <h1>AI Utility Dashboard</h1>
+        </div>
+        <div class="header-actions">
+          <span class="status-pill">Connected to Flask API</span>
+        </div>
+      </header>
+
+      <section class="hero-card">
+        <div>
+          <p class="eyebrow">All your AI utilities in one place</p>
+          <h2>Explore weather, headlines, jokes, recipes, vehicles, stocks, and NASA insights.</h2>
+          <p class="hero-copy">Use the menu to open any feature panel and fetch live data from the backend API.</p>
+        </div>
+        <div class="hero-badge">Live · Smooth · Responsive</div>
+      </section>
+
+      <section class="quick-grid" id="quickGrid">
+      </section>
+
+      <section class="panel-card">
+        <div class="panel-header">
+          <div>
+            <p class="section-label" id="panelLabel">Dashboard Overview</p>
+            <h2 id="panelTitle">Ready to explore features</h2>
+          </div>
+          <div id="panelMeta" class="panel-meta">Choose a tool from the sidebar</div>
+        </div>
+
+        <div id="panelContent" class="panel-content">
+          <div class="welcome-panel">
+            <p>Click any card or sidebar item to load a feature. The UI will show data in clean, human-friendly format and display loading states while fetching from the Flask backend.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
